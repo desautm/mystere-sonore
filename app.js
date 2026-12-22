@@ -92,9 +92,10 @@ $('#player').ontouchend = e => {
 
 async function init() {
   const data = await (await fetch('sons.json', {cache:'no-cache'})).json()
-  tracks = data.sons
-  if (!tracks.length) throw Error()
-  key = 'mystere-sonore-' + data.version
+  const entries = Array.isArray(data) ? data : data.sons
+  if (!Array.isArray(entries) || !entries.length) throw Error()
+  tracks = entries.map(path => path.replace(/^(?:\.\/)?sons\//, ''))
+  key = 'mystere-sonore-' + (data.version || 'liste-' + tracks.length)
   try {
     heard = new Set(JSON.parse(localStorage.getItem(key)).filter(i => Number.isInteger(i) && i>=0 && i<tracks.length))
   } catch {}
@@ -110,4 +111,8 @@ async function init() {
   })
   refresh()
 }
-init().catch(() => $('#count').textContent = 'Aucun extrait disponible. Rechargez la page.')
+init().catch(() => {
+  $('#count').textContent = location.protocol === 'file:'
+    ? 'Ouvrez le jeu avec Live Server pour charger les sons.'
+    : 'Impossible de charger la liste des extraits. Vérifiez sons.json.'
+})

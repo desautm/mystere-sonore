@@ -1,17 +1,26 @@
-{
-  "version": "51c6eebafe074bf5b53192171a684846",
-  "sons": [
-    "01.mp3",
-    "02.mp3",
-    "03.mp3",
-    "04.mp3",
-    "05.mp3",
-    "06.mp3",
-    "07.mp3",
-    "08.mp3",
-    "09.mp3",
-    "10.mp3",
-    "11.mp3",
-    "12.mp3"
-  ]
-}
+[
+  "sons/01.mp3",
+  "sons/02.mp3",
+  "sons/03.mp3",
+  "sons/04.mp3",
+  "sons/05.mp3",
+  "sons/06.mp3",
+  "sons/07.mp3",
+  "sons/08.mp3",
+  "sons/09.mp3",
+  "sons/10.mp3",
+  "sons/11.mp3",
+  "sons/12.mp3",
+  "sons/13.mp3",
+  "sons/14.mp3",
+  "sons/15.mp3",
+  "sons/16.mp3",
+  "sons/17.mp3",
+  "sons/18.mp3",
+  "sons/19.mp3",
+  "sons/20.mp3",
+  "sons/21.mp3",
+  "sons/22.mp3",
+  "sons/23.mp3",
+  "sons/24.mp3"
+]

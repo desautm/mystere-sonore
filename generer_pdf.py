@@ -10,7 +10,8 @@ ROOT = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--url", default="https://desautm.github.io/mystere-sonore/")
 url = parser.parse_args().url
-n = len(json.loads((ROOT / "sons.json").read_text(encoding="utf8"))["sons"])
+data = json.loads((ROOT / "sons.json").read_text(encoding="utf-8-sig"))
+n = len(data if isinstance(data, list) else data["sons"])
 green = "#183d32"
 
 
