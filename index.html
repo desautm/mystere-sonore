@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr-CA">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#183d32">
+<title>Mystère sonore – Édition des Fêtes</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+<header>
+<svg viewBox="0 0 320 66" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+<g id="side"><path d="M18 33h75" stroke-width="1"/><path d="M110 22Q111 33 120 33Q111 34 110 44Q109 34 100 33Q109 32 110 22" fill="currentColor" stroke="none"/></g>
+<use href="#side" transform="translate(320) scale(-1 1)"/>
+<path d="M133 44V32a27 27 0 0 1 54 0v12M144 35h-5q-6 0-6 7v8q0 7 6 7h5zM176 35h5q6 0 6 7v8q0 7-6 7h-5zM152 38v7m8-16v24m8-19v15"/>
+</svg>
+<h1>Mystère sonore</h1>
+<strong>Édition des Fêtes</strong>
+</header>
+<main>
+<p id="intro">Écoutez chaque extrait et notez sa provenance sur votre feuille de réponses.</p>
+<section id="list">
+<div class="row"><b id="count" aria-live="polite">Chargement…</b><button id="reset" disabled><span aria-hidden="true">↺</span> Réinitialiser</button></div>
+<progress value="0" aria-label="Progression"></progress>
+<div id="grid"></div>
+</section>
+<section id="player" hidden>
+<button id="back">← Tous les extraits</button>
+<article>
+<h2 tabindex="-1"></h2>
+<audio preload="metadata"></audio>
+<input type="range" min="0" max="1" value="0" step=".01" aria-label="Position de lecture">
+<div class="row"><time>0:00</time><time>–:––</time></div>
+<nav>
+<button id="prev" aria-label="Extrait précédent">❮</button>
+<button id="play"></button>
+<button id="next" aria-label="Extrait suivant">❯</button>
+</nav>
+<button id="restart">↺ Recommencer</button>
+<div id="error" role="alert"></div>
+</article>
+</section>
+</main>
+</html>

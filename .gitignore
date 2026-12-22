@@ -1,0 +1,16 @@
+*
+!.gitignore
+!.nojekyll
+!index.html
+!styles.css
+!app.js
+!sons.json
+!sons/
+!sons/[0-9]*.mp3
+!preparer_sons.py
+!generer_pdf.py
+!requirements.txt
+!README.md
+!.github/
+!.github/workflows/
+!.github/workflows/pages.yml
